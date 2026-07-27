@@ -2,6 +2,7 @@
 from typing import TypedDict, Annotated, List, Dict, Optional
 from langchain_core.messages import BaseMessage
 from langgraph.graph import add_messages
+from enum import StrEnum
 
 
 # class AgentState(TypedDict):
@@ -21,9 +22,14 @@ from langgraph.graph import add_messages
 #     sources: List[Dict]
 #     next: str
 
+class Intent(StrEnum):
+    RAG = "rag_question"
+    REPORT = "dda_report"
+
 class AgentState(TypedDict):
     """State for Due Diligence Agent"""
     messages: Annotated[List[BaseMessage], add_messages]
+    intent: Intent
     
     session_id: str
     company_name: str

@@ -8,38 +8,31 @@
    {
     "id": 2,
     "difficulty": "Easy",
-    "category": "Business Model",
-    "question": "What are Zepto's primary revenue streams?"
+    "category": "Company",
+    "question": "What problem does Zepto solve?"
   },
-
-  {
+    {
     "id": 3,
     "difficulty": "Medium",
-    "category": "Business Model",
-    "question": "Explain the unit economics of a mature dark store."
+    "category": "Traction",
+    "question": "What major milestones has Zepto achieved since its launch?"
   },
   {
     "id": 4,
     "difficulty": "Medium",
-    "category": "Competition",
-    "question": "How does Zepto differentiate itself from Blinkit and Swiggy Instamart?"
+    "category": "Funding",
+    "question": "How does Zepto plan to utilize the $500 million Series D funding?"
   },
-  {
+    {
     "id": 5,
     "difficulty": "Hard",
-    "category": "Financial Analysis",
-    "question": "How do Zepto's projected improvements in EBITDA depend on operational efficiency?"
+    "category": "Investment",
+    "question": "Why does Zepto believe it can achieve profitability by FY2026?"
   },
-  {
+    {
     "id": 6,
     "difficulty": "Hard",
-    "category": "Business Strategy",
-    "question": "How do Zepto's revenue streams contribute to long-term profitability?"
-  },
-   {
-    "id": 7,
-    "difficulty": "Medium",
-    "category": "Team",
-    "question": "Describe the experience of Zepto's senior leadership team."
+    "category": "Risk Analysis",
+    "question": "What execution risks could prevent Zepto from achieving its growth targets?"
   }
 ]

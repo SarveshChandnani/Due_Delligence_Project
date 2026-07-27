@@ -42,7 +42,7 @@ def setup_logger() -> logging.Logger:
     # ------------------------------
     file_handler = RotatingFileHandler(
         filename=config.LOGS_DIR / "evaluation.log",
-        maxBytes=5 * 1024 * 1024,   # 5 MB
+        maxBytes=5 * 1024 * 1024,
         backupCount=5,
         encoding="utf-8",
     )

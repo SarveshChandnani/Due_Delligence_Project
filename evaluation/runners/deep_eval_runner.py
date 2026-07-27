@@ -51,12 +51,10 @@ class DeepEvalRunner:
             )
 
             test_case = LLMTestCase(
-
                input=rag_response.question,
                actual_output=rag_response.answer,
                retrieval_context=rag_response.contexts,
                context=rag_response.contexts,
-
             )
 
             metric_scores = self.metric_evaluator.evaluate(
@@ -81,11 +79,8 @@ class DeepEvalRunner:
                 answer=rag_response.answer,
 
                 contexts=rag_response.contexts,
-
                 metrics=metric_scores,
-
                 execution_time=execution_time,
-
             )
 
         except Exception as e:
@@ -123,7 +118,6 @@ class DeepEvalRunner:
         self,
         dataset: List[EvaluationQuestion],
     ) -> List[EvaluationResult]:
-
         results = []
 
         for question in dataset:

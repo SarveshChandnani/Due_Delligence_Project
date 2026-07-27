@@ -64,3 +64,6 @@ temp_uploads/
 build/
 dist/
 *.egg-info/
+
+app/documents/storage/images/
+app/documents/storage/qdrant/

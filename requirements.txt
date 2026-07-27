@@ -26,3 +26,12 @@ fastembed
 fastembed-gpu
 pydantic>=2.11.0
 deepeval>=2.0.0
+pymupdf
+pillow
+torch 
+torchvision 
+torchaudio
+transformers
+accelerate
+safetensors
+git+https://github.com/illuin-tech/colpali.git

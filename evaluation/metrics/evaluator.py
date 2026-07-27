@@ -33,7 +33,6 @@ class MetricEvaluator:
         """
 
         scores: List[MetricScore] = []
-
         for metric in self.metrics:
 
             logger.info(
@@ -41,31 +40,31 @@ class MetricEvaluator:
                 metric.__class__.__name__,
             )
 
-            for metric in self.metrics:
-                try:
-                    metric.measure(test_case)
+            try:
+                metric.measure(test_case)
 
-                    scores.append(
+                scores.append(
 
-                        MetricScore(
-                            name=metric.__class__.__name__,
-                            score=metric.score,
-                            threshold=metric.threshold,
-                            passed=metric.is_successful(),
-                            reason=metric.reason,
-                        )
+                    MetricScore(
+                        name=metric.__class__.__name__,
+                        score=metric.score,
+                        threshold=metric.threshold,
+                        passed=metric.is_successful(),
+                        reason=metric.reason,
                     )
+                )
 
-                except Exception as e:
-                    logger.exception(e)
+            except Exception as e:
+                logger.exception(e)
 
-                    scores.append(
-                        MetricScore(
-                            name=metric.__class__.__name__,
-                            score=0.0,
-                            passed=False,
-                            reason=str(e),
-                        )
+                scores.append(
+                    MetricScore(
+                        name=metric.__class__.__name__,
+                        score=0.0,
+                        passed=False,
+                        reason=str(e),
                     )
+                )
+
 
         return scores

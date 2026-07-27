@@ -91,22 +91,17 @@ class EvaluationSummary(BaseModel):
     """
 
     total_questions: int
-
     successful: int
-
     failed: int
-
     success_rate: float = Field(
         ...,
         ge=0.0,
         le=100.0
     )
-
     metric_averages: Dict[str, float] = Field(
         default_factory=dict,
         description="Average score of every metric."
     )
-
     metric_pass_rate: Dict[str, float] = Field(
         default_factory=dict,
         description="Pass percentage of every metric."

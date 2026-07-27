@@ -12,6 +12,7 @@ from deepeval.metrics import (
     ContextualPrecisionMetric,
     ContextualRecallMetric,
     HallucinationMetric,
+    ContextualRelevancyMetric
 )
 
 
@@ -43,9 +44,14 @@ class RAGMetrics:
             #     include_reason=True
             # ),
 
-            HallucinationMetric(
-                threshold=0.75,
-                model="gpt-4.1-mini",
+            # HallucinationMetric(
+            #     threshold=0.75,
+            #     model="gpt-4.1-mini",
+            #     include_reason=True
+            # ),
+            ContextualRelevancyMetric(
+                threshold=0.7,
+                model="gpt-4.1",
                 include_reason=True
-            ),
+)
         ]
