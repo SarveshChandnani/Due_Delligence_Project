@@ -40,3 +40,4 @@ sqlalchemy[asyncio]>=2.0,<3.0
 asyncpg
 pydantic-settings
 python-dotenv
+langchain-tavily
