@@ -26,6 +26,8 @@ class Intent(StrEnum):
     RAG = "rag_question"
     REPORT = "dda_report"
 
+def merge_dicts(a, b): return {**(a or {}), **(b or {})}
+
 class AgentState(TypedDict):
     """State for Due Diligence Agent"""
     messages: Annotated[List[BaseMessage], add_messages]
@@ -40,6 +42,10 @@ class AgentState(TypedDict):
     financial_analysis: Optional[str]
     legal_ip_review: Optional[str]
     product_tech_risks: Optional[str]
+
+    errors: Annotated[dict, merge_dicts]
+    report_status: str                        
+    missing_sections: list[str]
     
     final_report: Optional[str]
     sources: List[Dict]

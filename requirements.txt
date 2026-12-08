@@ -34,4 +34,9 @@ torchaudio
 transformers
 accelerate
 safetensors
-git+https://github.com/illuin-tech/colpali.git
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]>=2.0,<3.0
+asyncpg
+pydantic-settings
+python-dotenv
