@@ -16,7 +16,7 @@ log = logging.getLogger("dd_graph.report")
 
 REPORT_SLOTS= asyncio.Semaphore(int(os.getenv("REPORT_SLOTS", "2")))       
 REPORT_TIMEOUT_S = 15 * 60
-MAX_CONCURRENCY = asyncio.Semaphore(int(os.getenv("MAX_CONCURRENCY", "3")))
+MAX_CONCURRENCY = int(os.getenv("MAX_CONCURRENCY", "3"))
 
 
 def _now() -> datetime:
@@ -94,7 +94,7 @@ async def _execute(graph, repo, db, report_id, session_id, company, progress) ->
                 changed = True
         if changed:
             await repo.update_progress(report_id, progress)
-            await db.commit()                  # commit per update so polling sees live progress
+            await db.commit()                  
 
     snapshot = await graph.aget_state(config)
     return snapshot.values
